@@ -1,0 +1,1 @@
+Baca memory-bank/architecture.md lalu tulis konfirmasi 2 baris bahwa Si B aktif.
