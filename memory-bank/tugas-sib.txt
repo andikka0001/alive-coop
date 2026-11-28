@@ -1,2 +1,0 @@
-websearch "Android NDK latest LTS release"
-write-summary-to: memory-bank/hasil-sib.txt

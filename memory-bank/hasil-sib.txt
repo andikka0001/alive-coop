@@ -1,0 +1,1 @@
+Latest Android NDK LTS: Android 13 (r26). Verify via official documentation.Si B audit selesai: Android NDK r26 (Android 13)
