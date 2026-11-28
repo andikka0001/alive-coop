@@ -1,3 +1,7 @@
+- [CLINE-V9.1-READY] Ollama v{versi_terbaru}
+- Tech stack: {tech_stack_summary}
+- Si B: {status_si_b}
+- Git: {status_push}
 # Active Context
 
 - **Status**: Duo AI Autopilot & Memory Bank initialized.
