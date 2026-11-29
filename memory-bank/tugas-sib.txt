@@ -1,1 +1,6 @@
-Tugas Si B: Verifikasi build 32/64-bit dengan mengecek bin/*.so menggunakan `ls -lh` dan `file`, lalu buat dokumentasi arsitektur di `docs/architecture.md` berdasarkan hasil audit NDK. Jangan edit file biner .so.
+1. Cek file biner di `bin/` dengan perintah:
+   - `ls -lh bin/*.so`
+   - `file bin/*.so`
+2. Dokumentasikan arsitektur di `docs/architecture.md` berdasarkan hasil cek.
+3. Jika build baru siap, buat flag `memory-bank/KIRIM-SO.flag`.
+4. Commit perubahan dan push ke repo dengan `git commit -am "Verifikasi build 32/64-bit" && git push"
