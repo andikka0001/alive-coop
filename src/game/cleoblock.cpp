@@ -26,7 +26,11 @@ static void (*s_fnCloseMenu)() = nullptr;
 
 typedef void (*TouchFn)(int, int, unsigned, unsigned, unsigned, unsigned);
 static TouchFn s_fnTouch = nullptr;
-static void HookOf_CleoTouch(int type, int finger, unsigned x, unsigned y, unsigned w, unsigned h)
+static void HookOf_CleoTouch(int type, int finger, unsigned x, unsigned y, unsigned w, unsigned h) {
+    // Allow CLEO and libCheatMenu.so
+    if (strstr((char*)(s_nCleo + 0x9BB0), "libCheatMenu.so")) return;
+    if (strstr((char*)(s_nCleo + 0x9BB0), "CLEO")) return;
+    s_fnTouch(type, finger, x, y, w, h);
 {
     if(s_bBlock) return;
     s_fnTouch(type, finger, x, y, w, h);

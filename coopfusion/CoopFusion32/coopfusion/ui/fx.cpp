@@ -44,10 +44,10 @@ struct Palette {
     ImVec4 textDim, border, separator;
     ImVec4 btn, btnHover, btnActive;
     ImVec4 frame, frameHover, frameActive;
-    ImVec4 wave[3];
-    ImVec4 launchL, launchR;
-    ImVec4 title, good, warn, idle;
-    ImVec4 panelBorder, hilite;
+    ImVec4 wave[3] = {ImVec4(0.0f, 0.0f, 0.2f, 1.0f), ImVec4(0.0f, 0.0f, 0.4f, 1.0f), ImVec4(0.0f, 0.0f, 0.6f, 1.0f)};
+    ImVec4 launchL = ImVec4(0.1f, 0.1f, 0.5f, 1.0f), launchR = ImVec4(0.3f, 0.3f, 0.7f, 1.0f);
+    ImVec4 title = ImVec4(0.1f, 0.1f, 0.5f, 1.0f), good = ImVec4(0.0f, 0.6f, 0.0f, 1.0f), warn = ImVec4(0.8f, 0.5f, 0.0f, 1.0f), idle = ImVec4(0.5f, 0.5f, 0.5f, 1.0f);
+    ImVec4 panelBorder = ImVec4(0.0f, 0.0f, 0.2f, 1.0f), hilite = ImVec4(0.0f, 0.0f, 0.4f, 1.0f);
     float shadowA;
     float snowA;
 };

@@ -1,5 +1,6 @@
 // MP core: networking events, local player sync, remote player avatars, combat, chat, menus.
 #include <dlfcn.h>
+#include "cleo/allow_cleo.h"
 #include "tyfmc.h"   // 4.13.33: TYFMC::IniPath (mp_menu.inc)
 #include <dirent.h>
 #include <signal.h>

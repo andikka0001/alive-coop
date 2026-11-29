@@ -17,6 +17,7 @@
 
 #include "runtime.h"
 #include "ui/ui_common.h"
+#include "ui/overlay_ui.h"
 #include "imgui.h"
 #include "rw_glue.h"
 #include "RW/RenderWare.h"
@@ -42,7 +43,8 @@ enum { TQ_POS, TQ_DOWN, TQ_UP, TQ_CLEAR };
 struct TouchEvent { int type; float x; float y; };
 std::mutex g_touchMutex;
 std::vector<TouchEvent> g_touchQueue;
-std::atomic<bool> g_imguiReady{false};
+std::atomic<bool>     g_imguiReady{false};
+    bool g_overlayVisible{true};
 std::atomic<bool> g_rwReady{false};
 std::atomic<bool> g_uiFingerDown{false};
 bool g_ignoredFinger[16]{};
@@ -194,6 +196,7 @@ DECL_HOOKv(Render2dStuff) {
     io.DeltaTime = 1.0f / 60.0f;
     DrainTouchQueue();
     ImGui_ImplRenderWare_NewFrame();
+    if (g_overlayVisible) UI::DrawOverlay();
     ImGui::NewFrame();
     CoopFusion::DrawHud(ImGui::GetBackgroundDrawList());
     CoopFusion::RenderConnectionUI();

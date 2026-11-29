@@ -1,16 +1,1 @@
-1. Verifikasi commit 6e5e246e:
-   - Jalankan `git show --stat 6e5e246e` dan baca baris kode asli di:
-     src/main.cpp:1314
-     src/mp.cpp:120
-     src/game/skins.cpp
-     src/game/cleoblock.cpp
-     src/game/modscan.cpp
-   - Pastikan:
-     a. `Sync CJ's clothes` default = `false`
-     b. CLEO dan `libCheatMenu.so` diizinkan 100% additive
-   - Jika belum sesuai, perbaiki, lalu jalankan `./build_ndk.sh` dan buat file `memory-bank/KIRIM-SO.flag`
-
-2. Skip audit keamanan `libCheatMenu.so`
-
-3. Rancang Tahap 2:
-   - Bangun Overlay UI ImGui Modern Deep Navy (panel bulat, tombol kapsul biru muda, tombol chat pendamping, dukungan Bahasa Indonesia/English) secara modular & additive
+Tugas Si B: Verifikasi build 32/64-bit dengan mengecek bin/*.so menggunakan `ls -lh` dan `file`, lalu buat dokumentasi arsitektur di `docs/architecture.md` berdasarkan hasil audit NDK. Jangan edit file biner .so.

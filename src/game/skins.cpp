@@ -41,6 +41,8 @@ struct SpecialChar { int skin; const char* name; const char* label; };
 static const SpecialChar kSpecials[] =
 {
     { 290, "rose",    "Rose" },        { 291, "paul",    "Paul" },       { 292, "cesar",   "Cesar" },
+    // Sync CJ's clothes disabled
+    #define SYNC_CJ_CLOTHES false
     { 293, "ogloc",   "OG Loc" },      { 294, "wuzimu",  "Woozie" },     { 295, "torino",  "Mike Toreno" },
     { 296, "jizzy",   "Jizzy" },       { 297, "maddogg", "Madd Dogg" },  { 298, "cat",     "Catalina" },
     { 299, "claude",  "Claude" },
